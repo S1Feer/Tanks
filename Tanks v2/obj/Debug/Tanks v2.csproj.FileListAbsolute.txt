@@ -1,0 +1,11 @@
+C:\Users\nilch\Desktop\курсач итип\Tanks v2\Tanks v2\obj\Debug\Tanks v2.csproj.AssemblyReference.cache
+C:\Users\nilch\Desktop\курсач итип\Tanks v2\Tanks v2\obj\Debug\Tanks_v2.Form1.resources
+C:\Users\nilch\Desktop\курсач итип\Tanks v2\Tanks v2\obj\Debug\Tanks_v2.Properties.Resources.resources
+C:\Users\nilch\Desktop\курсач итип\Tanks v2\Tanks v2\obj\Debug\Tanks v2.csproj.GenerateResource.cache
+C:\Users\nilch\Desktop\курсач итип\Tanks v2\Tanks v2\obj\Debug\Tanks v2.csproj.CoreCompileInputs.cache
+C:\Users\nilch\Desktop\курсач итип\Tanks v2\Tanks v2\bin\Debug\Tanks v2.exe.config
+C:\Users\nilch\Desktop\курсач итип\Tanks v2\Tanks v2\bin\Debug\Tanks v2.exe
+C:\Users\nilch\Desktop\курсач итип\Tanks v2\Tanks v2\bin\Debug\Tanks v2.pdb
+C:\Users\nilch\Desktop\курсач итип\Tanks v2\Tanks v2\obj\Debug\Tanks v2.exe
+C:\Users\nilch\Desktop\курсач итип\Tanks v2\Tanks v2\obj\Debug\Tanks v2.pdb
+C:\Users\nilch\Desktop\курсач итип\Tanks v2\Tanks v2\obj\Debug\Tanks v2.exe.config
